@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
-  "url": "https://github.com/pavelokhmak/orbit/raw/main/Orbit-1.2.zip",
-  "notes": "Много новых форматов: AVIF, TIFF, GIF, BMP, JPEG 2000, PSD, ICO, ICNS; видео MOV, M4V, HEVC; звук WAV, AIFF, CAF"
+  "version": "1.3",
+  "url": "https://github.com/pavelokhmak/orbit/raw/main/Orbit-1.3.zip",
+  "notes": "Новый дизайн в стиле iPhone: редактор фото, обрезка видео, подпись прямо на документе. Цвета темы, переключатель стекла, английский язык. Разрешения больше не слетают после обновления."
 }
