@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
-  "url": "https://github.com/pavelokhmak/orbit/raw/main/Orbit-1.1.zip",
-  "notes": "Выбор формата во втором кольце, редактор фото с поворотом и форматом, скриншоты в истории буфера"
+  "version": "1.2",
+  "url": "https://github.com/pavelokhmak/orbit/raw/main/Orbit-1.2.zip",
+  "notes": "Много новых форматов: AVIF, TIFF, GIF, BMP, JPEG 2000, PSD, ICO, ICNS; видео MOV, M4V, HEVC; звук WAV, AIFF, CAF"
 }
